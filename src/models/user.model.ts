@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-interface IUser extends Document{
+export interface IUser extends Document{
     name:string
     email:string;
     password?:string;
@@ -13,7 +13,7 @@ const userSchema = new mongoose.Schema<IUser>({
         required:true
     },
     email:{
-        Type:String,
+        type:String,
         required:true,
         unique:true
     },

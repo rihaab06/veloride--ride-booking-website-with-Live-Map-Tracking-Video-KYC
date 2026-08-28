@@ -1,3 +1,4 @@
 completed creating a user model
 completed connecting to thte database
-to do creating a register api
+done creating a register api
+todo authentication user

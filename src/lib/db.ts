@@ -10,15 +10,21 @@ if(!cached){
 
 const connectDB = async()=>{
 if(cached.conn){
+    // console.log("cached connection returned")
     return cached.conn
+}
+if(cached.promise){
+    // console.log("Promised connection")
 }
 
 if(!cached.promise){
+    //  console.log("new connection")
     cached.promise = mongoose.connect(mongodbUrl).then(c=>connection)
 }
 
 try{
     const conn = await cached.promise
+    // console.log("cached connection returned")
 }catch(error){
 console.log(error)
 }
