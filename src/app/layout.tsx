@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
+export const metaData: Metadata = {
   title: "VeloRide",
   description: "Online vehicle booking platform",
 };
